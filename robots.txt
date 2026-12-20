@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hoquangthinh.com/sitemap.xml
