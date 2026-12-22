@@ -281,6 +281,19 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:26px}
   .sh a{display:none}
   .edu>img{max-width:320px}
 }
+
+@media (max-width:600px){
+.tl{grid-template-columns:1fr;padding-left:6px;border-left:1.5px solid rgba(14,30,58,.25);margin-left:9px}
+.ms{display:grid;grid-template-columns:auto 1fr;column-gap:14px;padding:0 0 22px}
+.ms:before{grid-row:1/4;margin:2px 0 0 -16px}
+.ms .yr,.ms b,.ms span{grid-column:2}
+.ms span{line-height:1.5;display:block;margin-top:2px}
+.cl{min-height:44px;margin-bottom:4px}
+.s3d-links a{display:inline-flex;align-items:center;min-height:44px}
+.menu{min-width:44px;min-height:44px}
+}
+@media (hover:none){.cover .tap-c{display:none}}
+@media (hover:hover){.cover .tap-t{display:none}}
 </style>
 </head>
 <body>
@@ -387,7 +400,7 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:26px}
   </div>
   <div class="s3d" id="s3d">
     <iframe src="sss3-3d/stage.html" title="Sea Sound Session 3, interactive 3D stage and seat map" loading="lazy" allow="fullscreen"></iframe>
-    <button class="cover" type="button" aria-label="Explore the 3D stage"><span>Episode 3 stage in 3D · click to explore</span></button>
+    <button class="cover" type="button" aria-label="Explore the 3D stage"><span>Episode 3 stage in 3D · <i class="tap-c" style="font-style:normal">click</i><i class="tap-t" style="font-style:normal">tap</i> to explore</span></button>
   </div>
   <p class="s3d-links"><a href="sss3-3d/stage.html" target="_blank" rel="noopener">Open full screen ↗</a><a href="sss3-3d/">About the 3D model →</a></p>
   <div class="gal g-sss reveal">
