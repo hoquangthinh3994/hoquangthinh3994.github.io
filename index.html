@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thinh Ho (Hồ Quang Thịnh) · Director of Marketing &amp; Communications, Hospitality</title>
-<meta name="claude:search" content="A one-page personal portfolio website for a hospitality marketing director, with a hero portrait, featured project cards, results figures, skills, a five-step process, photo galleries, awards, a career timeline and a contact band. Pale mint background with navy and coral, bold condensed headings and circle shapes, similar to a creative resume or CV landing page.">
+<meta name="claude:search" content="A one-page personal portfolio website for a hospitality marketing director, with a hero portrait, featured project cards, results figures, skills, a five-step process, an embedded interactive 3D concert stage model, photo galleries, awards, a career timeline and a contact band. Pale mint background with navy and coral, bold condensed headings and circle shapes, similar to a creative resume or CV landing page.">
 <meta name="description" content="Thinh Ho (Christian) is Director of Marketing & Communications at The Pearl Hoi An. 9+ years in hospitality marketing in Central Vietnam: brand, PR, events, KOL partnerships and performance marketing.">
 <link rel="canonical" href="https://hoquangthinh.com/">
 <meta property="og:type" content="profile">
@@ -185,6 +185,12 @@ figure.alt figcaption{background:var(--coral)}
 .next .sold{position:relative;z-index:1;display:inline-block;background:var(--coral);color:#fff;font-weight:600;border-radius:4px;padding:6px 12px;margin:2px 0 12px}
 .next .sold b{font-family:'Oswald',sans-serif;font-size:20px;margin-right:4px}
 .next .sold span{display:block;font-weight:400;opacity:.85;font-size:12.5px}
+.s3d{position:relative;margin:0 0 28px;border-radius:8px;overflow:hidden;background:var(--navy);aspect-ratio:16/9;box-shadow:0 30px 60px rgba(14,30,58,.18)}
+.s3d iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.s3d .cover{position:absolute;inset:0;border:0;padding:0;margin:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding-bottom:22px}
+.s3d .cover span{background:rgba(14,30,58,.82);color:#fff;font:600 14px/1.2 'Inter',Arial,sans-serif;padding:11px 20px;border-radius:30px}
+.s3d-links{display:flex;gap:22px;flex-wrap:wrap;margin:-14px 0 28px;font-size:14px;font-weight:600}
+.s3d-links a{color:var(--navy);text-decoration:none}.s3d-links a:hover{color:var(--coral)}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .pill{padding:6px 14px;border-radius:20px;background:var(--card);border:1.5px solid var(--line);font-size:13px;font-weight:500;color:var(--navy)}
 
@@ -267,6 +273,7 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:26px}
   .rh,.rh4{grid-template-columns:1fr}
   .hero h1{font-size:15vw}
   .res>*,.hon>*,.hon2>*,.edu>*,.cta>*{min-width:0}
+  .s3d{aspect-ratio:auto;height:72vh}
   .g-sss,.g-ev,.g-kol,.g-ph{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:180px}
   .g-sss .a,.g-sss .b,.g-sss .w,.g-kol .wide{grid-column:span 2;grid-row:auto}
   .g-ev .tall,.g-kol .tall,.g-ph .big{grid-row:span 2}
@@ -375,10 +382,14 @@ footer{text-align:center;font-size:13px;color:var(--mut);padding:26px}
       <h3 class="cond" style="font-size:clamp(36px,5vw,58px)"><span class="navy">Live by the sea,</span><br><span class="coral">feel the pearl</span></h3>
       <p style="margin-top:16px">A live music series on the Harmony Lawn of The Pearl Hoi An, built as a destination event platform: tickets, stay-and-concert packages, sponsors and F&amp;B. I lead the concept, partnerships and KOL plan, and led the build of a direct ticketing system on seasoundsession.com with an agency partner, so ticket sales, guest data and revenue stay in-house.</p>
       <div class="pills"><span class="pill">Hà Nhi</span><span class="pill">Phan Mạnh Quỳnh</span><span class="pill">Uyên Linh</span><span class="pill">Vicky Nhung</span><span class="pill">Hakoota</span></div>
-      <div class="btns" style="margin-top:22px"><a class="btn fill" href="sss3-3d/">Explore the Episode 3 stage in 3D</a></div>
     </div>
     <div class="next"><p class="k">Next episode</p><p class="n">#3</p><p class="sold"><b>50%</b> of tickets sold within 24 hours of launch <span>(Dec 2026)</span></p><p style="font-weight:600;color:#fff;font-size:17px">14 February 2027 · 19:30</p><p>Hoàng Tôn · Hà An Huy · Thảo Trang</p><p style="margin-top:12px;font-size:13.5px;color:#9FB0C8">Four episodes planned for 2027: February, June, September and December.</p></div>
   </div>
+  <div class="s3d" id="s3d">
+    <iframe src="sss3-3d/stage.html" title="Sea Sound Session 3, interactive 3D stage and seat map" loading="lazy" allow="fullscreen"></iframe>
+    <button class="cover" type="button" aria-label="Explore the 3D stage"><span>Episode 3 stage in 3D · click to explore</span></button>
+  </div>
+  <p class="s3d-links"><a href="sss3-3d/stage.html" target="_blank" rel="noopener">Open full screen ↗</a><a href="sss3-3d/">About the 3D model →</a></p>
   <div class="gal g-sss reveal">
     <figure class="a"><img src="img/sss_beams.jpg" alt="Blue light beams over the Sea Sound Session stage and a seated crowd at night" loading="lazy"><figcaption>Ep.1 · Opening night</figcaption></figure>
     <figure class="b alt"><img src="img/sss_aerial.jpg" alt="Aerial night view of the Sea Sound Session stage and audience" loading="lazy"><figcaption>Ep.2 · Harmony Lawn</figcaption></figure>
@@ -522,6 +533,7 @@ if('IntersectionObserver' in window){
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 }else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
 document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.s3d .cover').forEach(c=>c.onclick=()=>{const f=c.previousElementSibling;c.remove();f.focus()});
 </script>
 </body>
 </html>
